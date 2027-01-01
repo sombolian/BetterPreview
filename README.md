@@ -83,7 +83,7 @@ Not by itself. BetterPreview adds that, with the same 400 ms wait as the Windows
 
 ### Should I get BetterPreview or BetterDock?
 
-BetterPreview keeps Apple’s Dock. BetterDock, coming soon, replaces it, has these previews built in and shows one icon for an app that’s open several times. You don’t need both.
+BetterPreview keeps Apple’s Dock. [BetterDock](https://github.com/sombolian/BetterDock) replaces it, has these previews built in and shows one icon for an app that’s open several times. You don’t need both.
 
 ### Why do the previews show icons instead of pictures?
 
@@ -109,7 +109,7 @@ Every new build needs its permissions again. `KEEP_PERMISSIONS=1 ./build.sh --in
 
 ## More for the Mac
 
-[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · BetterSnap (snipping tool, coming soon) · BetterDock (a Dock with one icon per app, coming soon) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
+[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · [BetterSnap](https://github.com/sombolian/BetterSnap) (snipping tool that copies text in 18 languages) · [BetterDock](https://github.com/sombolian/BetterDock) (a Dock with one icon per app) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
 
 ## License
 
