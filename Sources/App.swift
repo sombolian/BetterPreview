@@ -23,6 +23,9 @@ final class PreviewApp: BetterApp {
                 ])
     }
 
+    /// The previews go on without the settings.
+    override var outlivesItsWindows: Bool { true }
+
     override func makePages() -> [SettingsPage] {
         [SettingsPage("Previews", symbol: "rectangle.on.rectangle") {
             PreviewsPage(preferences: preferences, otherDock: otherDock)
