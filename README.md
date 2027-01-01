@@ -4,10 +4,7 @@
 <p align="center"><a href="https://github.com/sombolian/BetterPreview/releases/latest"><img src="docs/images/download.svg" height="44" alt="Download BetterPreview for Mac"></a></p>
 <p align="center"><sub>Free and open source · macOS 14 or later · Apple silicon</sub></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/previews-dark.png">
-  <img src="docs/images/previews.png" alt="Three window previews above an app’s icon in the Dock">
-</picture>
+![Animation: the pointer rests on Notes in the Dock and its two windows appear, moves on to Calendar, rests on a preview to see that window at full size, and a click brings it forward](docs/images/peek.gif)
 
 It adds to Apple’s own Dock and changes nothing about it.
 
@@ -16,9 +13,18 @@ It adds to Apple’s own Dock and changes nothing about it.
 - **Look before you click.** Rest on a preview to see that window at full size, where it really is.
 - **Scroll** over the icon to step through the windows.
 - **Close or quit from the preview.** The power button quits the app, a middle-click closes only that window.
-- **Many windows?** They become a list.
+- **Light and dark.** The previews follow your Mac’s appearance.
 
-<p align="center"><img src="docs/images/list.png" width="420" alt="A list of eight windows, used when the previews don’t fit"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/previews-dark.png">
+  <img src="docs/images/previews.png" alt="Two window previews above the Notes icon in the Dock">
+</picture>
+
+## Many windows of one app
+
+When the pictures don’t fit next to each other any more, they become a list. It works the same way: point, rest to look, click.
+
+![A list of thirteen windows above the Notes icon in the Dock](docs/images/list.png)
 
 It works with the Dock at the bottom, left or right, on any display. It never takes the keyboard from the window you’re in, and it’s idle until you point at the Dock.
 
@@ -109,7 +115,7 @@ Every new build needs its permissions again. `KEEP_PERMISSIONS=1 ./build.sh --in
 
 ## More for the Mac
 
-[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · [BetterSnap](https://github.com/sombolian/BetterSnap) (snipping tool that copies text in 18 languages) · [BetterDock](https://github.com/sombolian/BetterDock) (a Dock with one icon per app) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
+[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · [BetterSnap](https://github.com/sombolian/BetterSnap) (snipping tool that copies text in 18 languages) · [BetterDock](https://github.com/sombolian/BetterDock) (a Dock with one icon per app, widgets, and a live card that shows your music, timers and what just happened) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
 
 ## License
 
